@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#39204f">
+  <meta name="description" content="Join Campus Coders, your college coding club for learning, building, and finding community.">
+  <title>Join Us — Campus Coders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="nav container" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="Campus Coders home"><img class="brand-image" src="images/logo.png" alt=""><span>campus<span class="brand-light">coders</span></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button><div class="nav-links" id="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="activities.html">Activities</a><a href="events.html">Events</a><a href="team.html">Our team</a><a class="nav-join" href="join.html" aria-current="page">Join the club <span aria-hidden="true">↗</span></a></div></nav></header>
+  <main>
+    <section class="page-hero"><div class="container"><p class="eyebrow">04 / Your turn</p><h1>Pull up a chair.<br><span>We saved you one.</span></h1><p>No experience required, promise. Tell us a little about yourself and come meet your campus coding community.</p></div></section>
+    <section class="join join-page section-pad"><div class="container join-grid">
+      <div class="join-copy"><p class="eyebrow">Your first step</p><h2>Show up curious.<br><span>That’s plenty.</span></h2><p>We’ll send you details about the next meetup and help you find the right activities for you.</p><div class="join-note"><span>✳</span><p>Not sure yet? That’s a perfectly good reason to come say hi.</p></div></div>
+      <form class="join-form" id="join-form">
+        <div class="form-heading"><span>CLUB REGISTRATION</span><span>✳</span></div>
+        <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name" required minlength="2">
+        <label for="email">College email</label><input id="email" name="email" type="email" placeholder="you@college.edu" autocomplete="email" required>
+        <div class="form-row"><div><label for="department">Department</label><select id="department" name="department" required><option value="" disabled selected>Choose one</option><option>Computer Science</option><option>Engineering</option><option>Arts &amp; Humanities</option><option>Business</option><option>Science</option><option>Other</option></select></div>
+          <div><label for="year">Year of study</label><select id="year" name="year" required><option value="" disabled selected>Choose one</option><option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>Postgraduate</option></select></div></div>
+        <button class="button button-primary submit-button" type="submit">Count me in <span aria-hidden="true">↗</span></button><p class="form-message" id="form-message" aria-live="polite"></p><p class="form-footnote">This demo form doesn’t send or store your details.</p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-image" src="images/logo.png" alt=""><span>campus<span class="brand-light">coders</span></span></a><p>Made with curiosity (and snacks) on campus.</p><div class="social-links" aria-label="Social media"><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="contact.html">Contact</a></div></div><div class="container footer-bottom"><span>© 2026 Campus Coders</span><a href="#">Back to the top ↑</a><span>Built by students, for students.</span></div></footer>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#39204f">
+  <meta name="description" content="Campus Coders is a friendly college coding club. Learn, build, and find your people.">
+  <title>Campus Coders — Build together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Campus Coders home"><img class="brand-image" src="images/logo.png" alt=""><span>campus<span class="brand-light">coders</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="activities.html">Activities</a><a href="events.html">Events</a><a href="team.html">Our team</a><a class="nav-join" href="join.html">Join the club <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Your campus. Your community. Your code.</p>
+          <h1>Good ideas<br>start with <span>hello world.</span></h1>
+          <p class="hero-intro">A friendly corner of campus for curious minds. Learn a new skill, find your people, and build things you’re proud of.</p>
+          <div class="hero-actions"><a class="button button-primary" href="join.html">Find your people <span aria-hidden="true">↗</span></a><a class="text-link" href="activities.html">See what we do <span aria-hidden="true">→</span></a></div>
+          <div class="hero-note">
+            <div class="avatar-stack" aria-hidden="true"><img src="images/profile1.jpg" alt=""><img src="images/profile2.jpg" alt=""><img src="images/profile3.jpg" alt=""></div>
+            <p><strong>Good company, great code.</strong><br>And room for one more.</p>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a code editor">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="spark spark-one">✳</div><div class="spark spark-two">✦</div>
+          <div class="code-window">
+            <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>your-next-idea.js</span><span class="window-menu">•••</span></div>
+            <div class="code-content" aria-hidden="true">
+              <div><span class="line-no">01</span><span class="code-purple">const</span> <span class="code-yellow">community</span> = {</div>
+              <div><span class="line-no">02</span>&nbsp;&nbsp;curious: <span class="code-green">true</span>,</div>
+              <div><span class="line-no">03</span>&nbsp;&nbsp;ideas: <span class="code-orange">"big"</span>,</div>
+              <div><span class="line-no">04</span>&nbsp;&nbsp;members: <span class="code-blue">"you + us"</span>,</div>
+              <div><span class="line-no">05</span>};</div>
+              <div class="code-gap"><span class="line-no">06</span></div>
+              <div><span class="line-no">07</span><span class="code-purple">while</span> (learning) {</div>
+              <div><span class="line-no">08</span>&nbsp;&nbsp;buildSomethingCool();</div>
+              <div><span class="line-no">09</span>}</div>
+              <div class="code-gap"><span class="line-no">10</span></div>
+              <div><span class="line-no">11</span><span class="code-comment">// there's a place for you here ✨</span></div>
+              <div><span class="line-no">12</span><span class="cursor"></span></div>
+            </div>
+          </div>
+          <div class="floating-chip chip-top"><span>✦</span> learn by doing</div><div class="floating-chip chip-bottom"><span>⌘</span> made together</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="activities.html"><span></span> Explore club activities</a>
+    </section>
+    <section class="home-cta section-pad"><div class="container home-cta-inner"><div><p class="eyebrow">Your turn</p><h2>We saved you<br><span>a seat.</span></h2></div><a class="button button-primary" href="join.html">Join the club <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-image" src="images/logo.png" alt=""><span>campus<span class="brand-light">coders</span></span></a><p>Made with curiosity (and snacks) on campus.</p><div class="social-links" aria-label="Social media"><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a><a href="https://linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="contact.html">Contact</a></div></div>
+    <div class="container footer-bottom"><span>© 2026 Campus Coders</span><a href="#home">Back to the top ↑</a><span>Built by students, for students.</span></div>
+  </footer>
+</body>
+</html>
